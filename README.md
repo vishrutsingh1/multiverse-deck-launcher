@@ -25,7 +25,3 @@ Get `QuickDeck.exe` from the [latest release](https://github.com/vishrutsingh1/m
 ## Build
 
 Run `build.cmd`. It uses the C# compiler included in Windows.
-
-## License
-
-[MIT](LICENSE)
