@@ -3,7 +3,4 @@ dist/
 *.exe
 
 # personal pictures: only the ones in docs belong in the repository
-*.png
-*.jpg
-*.jpeg
-!docs/*.png
+
