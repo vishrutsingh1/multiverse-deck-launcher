@@ -21,8 +21,8 @@ using Microsoft.Win32;
 
 [assembly: AssemblyTitle("Quick Deck")]
 [assembly: AssemblyDescription("Animated quick-launch deck for the Windows desktop")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.0.1.0")]
+[assembly: AssemblyFileVersion("1.0.1.0")]
 
 namespace QuickDeck
 {
@@ -1075,11 +1075,11 @@ namespace QuickDeck
     // An optional picture beside the arrow, supplied by the user, with its background cleared.
     static class Portrait
     {
-        // villain.png or villain.jpg next to the program, or null. Only that name, so that the deck
+        // character.png or character.jpg next to the program, or null. Only that name, so that the deck
         // never shows some other picture from the same folder.
         public static string Find()
         {
-            foreach (string name in new string[] { "villain.png", "villain.jpg", "villain.jpeg" })
+            foreach (string name in new string[] { "character.png", "character.jpg", "character.jpeg" })
             {
                 string path = Path.Combine(Application.StartupPath, name);
                 if (File.Exists(path)) return path;

@@ -14,7 +14,7 @@ Get `QuickDeck.exe` from the [latest release](https://github.com/vishrutsingh1/m
 - **Edit, move or remove a button:** right-click it.
 - **Open the multiverse:** right-click, choose **Layout** and put the arrow on the left or right edge. Then point at the arrow.
 - **Change the look:** set the collision timing or turn on the starry sky under **Layout**.
-- **Add your own villain:** save a picture as `villain.png` or `villain.jpg` next to `QuickDeck.exe`.
+- **Add your own character:** save a picture as `character.png` or `character.jpg` next to `QuickDeck.exe`, and it appears beside the arrow.
 
 ## Build
 
