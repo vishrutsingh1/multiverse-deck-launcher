@@ -2,11 +2,17 @@
 
 An animated quick-launch deck for Windows 10 and 11. Your apps, folders and websites open from the edge of the screen as a multiverse of spinning Earths.
 
+### [▶ Try it in your browser](https://claude.ai/artifact/24N4b9TTukRPNLKXQuBKU8) &nbsp;·&nbsp; [⬇ Download for Windows](https://github.com/vishrutsingh1/multiverse-deck-launcher/releases/latest)
+
 ![Quick Deck opening from the edge of the screen](docs/multiverse.gif)
+
+## Try it
+
+The [live demo](https://claude.ai/artifact/24N4b9TTukRPNLKXQuBKU8) runs in your browser with nothing to install. Point at the arrow on the edge of the screen and click an Earth. The demo opens websites; the Windows app also opens your folders and programs.
 
 ## Download
 
-Get `QuickDeck.exe` from the [latest release](https://github.com/vishrutsingh1/multiverse-deck-launcher/releases/latest), move it to a folder you'll keep and run it. There's nothing to install. The app isn't signed, so Windows may ask you to confirm the first time.
+Get `QuickDeck.exe` from the [latest release](https://github.com/vishrutsingh1/multiverse-deck-launcher/releases/latest), move it to a folder you'll keep and run it. The app isn't signed, so Windows may ask you to confirm the first time.
 
 ## Use
 
